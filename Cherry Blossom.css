@@ -55,13 +55,13 @@ BUT I recommend repeating patterns rather than full images. */
 body {
 background: url('https://i.pinimg.com/originals/37/48/7a/37487a3b1fecc64956498df6b2011497.gif') center center fixed;
 background-size: 100%;
-color: #ffffff; } }
+color: #ab544d; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://i.pinimg.com/originals/37/48/7a/37487a3b1fecc64956498df6b2011497.gif') center center fixed;
 background-size: cover;
-color: #ffffff; } }
+color: #ab544d; } }
 
 /* SCROLL BOXES */
  
