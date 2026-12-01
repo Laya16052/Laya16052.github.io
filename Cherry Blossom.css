@@ -85,11 +85,11 @@ text-align: center !important;
 font-family: "Fontdiner Swanky", serif;}
 
 h2 {
-color: #ffffff !important;
+color: #ab544d !important;
 font-size: 24px;}
 
 h3 {
-color: #e64b54 !important;
+color: #ab544d !important;
 font-size: 18px;}
  
 /* LINKS
@@ -240,7 +240,7 @@ box-shadow: none !important;  } */
  
 .panel {
 background: rgb(252, 175, 176, 0.8) !important;
-color: #ffffff !important;
+color: #ab544d !important;
 border: 2px solid #ffffff !important;
 border-radius: 0px !important;
 box-shadow: none !important;  }
