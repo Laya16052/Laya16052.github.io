@@ -55,13 +55,13 @@ BUT I recommend repeating patterns rather than full images. */
 body {
 background: url('https://images.hdqwalls.com/download/itachi-uchiha-iconic-presence-np-1920x1080.jpg') center center fixed;
 background-size: 100%;
-color: #ffffff; } }
+color: #5e020a; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://images.hdqwalls.com/download/itachi-uchiha-iconic-presence-np-1920x1080.jpg') center center fixed;
 background-size: cover;
-color: #ffffff; } }
+color: #5e020a; } }
 
 /* SCROLL BOXES */
  
@@ -85,11 +85,11 @@ text-align: center !important;
 font-family: "New Rocker", system-ui;}
 
 h2 {
-color: #5e020a !important;
+color: #ffffff !important;
 font-size: 24px;}
 
 h3 {
-color: #5e020a !important;
+color: #ffffff !important;
 font-size: 18px;}
  
 /* LINKS
@@ -360,7 +360,7 @@ view breeding requests, view user log, and view attack history buttons */
  
 .feature {
 background: rgba(5, 1, 0, 0.9) !important;
-color: #5e020a !important;
+color: #ffffff !important;
 border: 3px double #000000 !important;
 border-radius: 0px !important;  }
 
@@ -416,7 +416,7 @@ border-radius: 0px !important;  }
 .inner-table .right {
 background: rgba(99, 0, 0, 0.8) !important;
 border-radius: 0px !important; 
-color: #5e020a !important; } 
+color: #ffffff !important; } 
 
 .right_odd {
 background: none !important; }
