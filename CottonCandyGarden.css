@@ -901,3 +901,9 @@ right:-0px;
 bottom: -10px;
 z-index: 100;
 pointer-events: none
+
+	/* Purple Fish - https://www.cursors-4u.com/cursor/purple-fish */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/purple-fish-69ec20fb-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
