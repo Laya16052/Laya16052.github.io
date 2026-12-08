@@ -738,10 +738,11 @@ AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
 
 	/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
- {
+* {
   cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
 }
 /* End www.Cursors-4U.com Code */
+
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
