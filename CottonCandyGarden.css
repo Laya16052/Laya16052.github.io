@@ -736,7 +736,12 @@ img[src$="icon_doubloon.png"] {
 /* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
 AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
 DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
-	
+
+	/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
+ {
+  cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
 /* CREDIT - no touchy this part, the code will work just fine */
  
 .breadcrumb::after {
@@ -887,12 +892,6 @@ or fill out both i can't stop you but it'll be a clusterfuck */
     .pun-graphics a {
         color: #ffffff !important;
     }
-
-/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
- {
-  cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
-}
-/* End www.Cursors-4U.com Code */
 
 /* PAGEDOLL */
 .container.main::before {
