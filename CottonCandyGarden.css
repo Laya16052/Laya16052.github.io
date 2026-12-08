@@ -888,9 +888,15 @@ or fill out both i can't stop you but it'll be a clusterfuck */
         color: #ffffff !important;
     }
 
+/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
+ {
+  cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
 /* PAGEDOLL */
 .container.main::before {
-background-image: url('https://i.ibb.co/XfDG9pHp/j-LGhg-PCD.png') !important;
+background-image: url('https://i.ibb.co/XfDG9pHp/j-LGhg-PCD.png');
 background-size: contain;
 background-repeat: no-repeat;
 position: fixed;
@@ -900,10 +906,5 @@ width:250px;
 right:-0px;
 bottom: -10px;
 z-index: 100;
-pointer-events: none
+pointer-events: none;
 
-/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
-* {
-  cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
-}
-/* End www.Cursors-4U.com Code */
