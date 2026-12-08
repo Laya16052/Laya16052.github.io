@@ -413,7 +413,7 @@ otherwise it can make your navbar look weird.
 192x120 */
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-	content: url('https://i.postimg.cc/dQHTdNk5/2cfc33bd98768be364b103f4c2208ae5.png');
+	content: url('https://i.ibb.co/CKzpQ0Hd/2cfc33bd98768be364b103f4c2208ae5.png');
 height: 150px !important;   /* matches official logo height */
     top: -25%;                 /* adjust if you want it lower/higher */
     position: relative;        /* ensures top offset works */
@@ -479,41 +479,41 @@ height: 120px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png') !important;
+content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png') !important;
+content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png') !important;
 background-size: cover;
 width: 100%;
 height: auto; } 
 
 /* KING DYNASTY */
 img[src$="den_ancestors.png"] {
-    content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png')!important;
+    content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png')!important;
     width:185px!important; }
  
 /* PRIDE DYNASTY */
 img[src$="ancestorsfem.png"] {
-    content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png')!important;
+    content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png')!important;
     width:185px!important; }
  
 /* ACHIEVMENTS */
 img[src$="den_achievements.png"] {
-    content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png')!important;
+    content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png')!important;
     width:185px!important; }
  
 /* SHOWCASE */
 img[src$="den_showcase.png"] {
-    content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png')!important;
+    content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png')!important;
     width:185px!important; }
 
 
 /* BEETLE BOOK */
 img[src$="den_beetlebook.png"] {
-    content:url('https://i.postimg.cc/VNhr6kWN/03b568bb42fed38d9d8b1268f72019c3.png')!important;
+    content:url('https://i.ibb.co/3mTg4tPJ/03b568bb42fed38d9d8b1268f72019c3.png')!important;
     width:185px!important; }
 
 /* CAVE COMPATIBILITY
@@ -631,105 +631,105 @@ if you do not want to change currency icons, simply delete this section of code 
  
 /* GOLD BEETLE */
 img[src$="gold.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* SILVER BEETLE */
 img[src$="silver.png"] {
-    content:url('https://i.postimg.cc/vBY0N2v0/fa3a1971287b282f860c130d6ea94b2d.png')!important;
+    content:url('https://i.ibb.co/3yTPDjbk/fa3a1971287b282f860c130d6ea94b2d.png')!important;
     width:50px!important; }
 	
 /* EVENT CURRENCY */
  
 /* JAN */
 img[src$="dermestid.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* FEB */
 img[src$="heartshell.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* MARCH */
 img[src$="beetlerhino.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* APRIL */
 img[src$="easteregg.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
  
 /* MAY */
 img[src$="beetlemant.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* JUNE */
 img[src$="khepri.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* JULY - METEORITE SHARDS */
 img[src$="shard.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* JULY - AXION CORES */
 img[src$="axion.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* AUG - CARRION BONES */
 img[src$="beetlecarrion.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* AUG - DRY BONES */
 img[src$="bone.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* SEPT - JEWEL BEETLES */
 img[src$="beetlejewel.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* SEPT - ELDRITCH TOKENS */
 img[src$="eldritch.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* OCT - BLOOD BEETLES */
 img[src$="beetleblood.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* OCT - NEPHILIM FEATHERS */
 img[src$="nephelinefeather.png"] {
-    content:url('https://i.postimg.cc/VLfbbQk0/ff0c1556f392040f101f5210997ac822.png')!important;
+    content:url('https://i.ibb.co/t5VppTw/ff0c1556f392040f101f5210997ac822.png')!important;
     width:50px!important; }
  
 /* OCT - DEMON SCALES */
 img[src$="demonicscale.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
  
 /* NOV */
 img[src$="scarabbeetle.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
  
 /* DEC */
 img[src$="stinkbug.png"] {
-    content:url('https://i.postimg.cc/WbwCXrjd/e7d59f578ca435b088c9993c3fb39638.png')!important;
+    content:url('https://i.ibb.co/yc1tvRdH/e7d59f578ca435b088c9993c3fb39638.png')!important;
     width:50px!important; }
 	
 /* TREASURE HUNT */
 img[src$="icon_doubloon.png"] {
-    content:url('https://i.postimg.cc/Y0YKpyJk/70cdc3464215399f0b84219aba98cc1c.png')!important;
+    content:url('https://i.ibb.co/Z1LyfpJr/70cdc3464215399f0b84219aba98cc1c.png')!important;
     width:50px!important; }
 
 
@@ -763,7 +763,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 /* MEMBER ONLINE */
 .member-online {
     background: none;
-    content:url('https://i.postimg.cc/gjq8bGkd/ezgif-com-remove-background-(5).gif')!important;
+    content:url('https://i.ibb.co/TMPvXkjC/ezgif-com-remove-background-5.gif')!important;
 	border-radius: 0px;
     width:40px!important;
     height:40px;
@@ -773,7 +773,7 @@ or fill out both i can't stop you but it'll be a clusterfuck */
 /* MEMBER OFFLINE */
 .member-offline {
     background: none;
-    content:url('https://i.postimg.cc/8zrk7tM3/ezgif-com-remove-background-(6).gif')!important;
+    content:url('https://i.ibb.co/HfnDBXPj/ezgif-com-remove-background-6.gif')!important;
 	border-radius: 0px;
     width:40px!important;
     height:40px;
@@ -902,8 +902,8 @@ bottom: -10px;
 z-index: 100;
 pointer-events: none
 
-	/* Purple Fish - https://www.cursors-4u.com/cursor/purple-fish */
+/* Violet Siamese Fish - https://www.cursors-4u.com/cursor/violet-siamese-fish */
 * {
-  cursor: url('https://cdn.cursors-4u.net/previews/purple-fish-69ec20fb-32.webp') 32 32, auto !important;
+  cursor: url('https://cdn.cursors-4u.net/previews/violet-siamese-fish-5027d984-32.webp') 32 32, auto !important;
 }
 /* End www.Cursors-4U.com Code */
