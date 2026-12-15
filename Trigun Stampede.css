@@ -458,22 +458,27 @@ you can copy and paste for more caves or mounds than what's provided
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://i.ibb.co/p6wjhbvk/Vash-2.jpg')!important;
-width: 260px;
+width: 220px;
 height: 120px; }
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://i.ibb.co/8L3p9Rcs/download-2.jpg')!important;
-width: 260px;
+width: 220px;
 height: 120px; }
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://i.ibb.co/Y7RpNLm4/TRIGUN-STAMPEDE-What-s-a-Plant-1.jpg')!important;
-width: 260px;
+width: 220px;
 height: 120px; }
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://i.ibb.co/Cs0DXdxB/Vash.jpg')!important;
-width: 260px;
+width: 220px;
+height: 120px; }
+
+div.cave-grid>img[src$="emptycaveslotbanner.png"] {
+content: url('https://i.ibb.co/XZmT7kKw/Vash-3.png')!important;
+width: 220px;
 height: 120px; }
 
 /* This changes unsorted beetle icon */
