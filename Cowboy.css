@@ -1,0 +1,836 @@
+/* jester (#187561) and katie's free css template (#106445) -
+made based off of katie's v2 free css template / should be considered v3
+
+NOTE: THIS IS A SIMPLIFIED VERSION OF THE ORIGINAL TEMPLATE
+I'm using this for my CSS Tutorial as a simplified option for users who may not be as familiar with
+CSS as others. If you are a user familiar with CSS, you can find the full template here:
+https://github.com/jesterkatietestacc/testcss/blob/main/!%20jesterkatiefreetemp.css
+
+if you're unsure of what something may do, or worried it may break something if you change it, feel free to leave it alone
+you can change stuff with inspect element to see if it'll help
+
+you can use this for commissions, for personal use, etc.
+please do not remove the credit of all the users who went into this, though.
+
+there are a lot of other codes at use here randomly strewn throughout this and various other
+codes done by the both of us.
+below is a list of ids credited with other pieces/inspiration for various things in this template
+just because a user is credited it does not mean their code is used in one specific css made with this template,
+or even present in this template version. however, these are all users who have made significant contributions to css coding
+and it's almost impossible to ignore what they've done. in some way or the other, they are present in this code
+Pandora #144118
+Kat  #94329
+tawny #251887
+Austin #43750 
+Bobcat (#79288)
+Tserin (#2230)
+Atticus (#198107) */
+ 
+/* FONTS - Import from Google Fonts */
+ 
+@import url('https://fonts.googleapis.com/css2?family=Kings&display=swap');
+ 
+body {font-family: "Kings", cursive;}
+ 
+.topbar {font-family: "Kings", cursive;}
+ 
+.navbar {font-family: "Kings", cursive;}
+
+/* BACKGROUNDS 
+The first one is for PC, the second is for mobile. You can also use an image in the second one
+via replacing #HEX with url('IMG LINK') center center fixed;
+BUT I recommend repeating patterns rather than full images. */
+ 
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://i.ibb.co/67JP5qd0/475340935645210471.webp') center center fixed;
+background-size: 100%;
+color: #E5DACA; } }
+
+@media screen and (max-width: 600px){
+body {
+background: url('https://i.ibb.co/67JP5qd0/475340935645210471.webp') center center fixed;
+background-size: cover;
+color: #E5DACA; } }
+
+/* SCROLL BOXES */
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #000000;}
+::-webkit-scrollbar-thumb {
+background: #361c06; } 
+/* first number is thumb, second is track, firefox only */
+:root {
+scrollbar-color: #361c06 #000000 !important;
+scrollbar-width: auto;}
+ 
+/* HEADERS -
+H1 is the big header that says 'X's Den'
+H2 is not used anywhere in the default look unless you want to use it.
+H3 is used in the side bar (above the energy panel, achievement panel, etc. */
+ 
+h1 {
+color: #E5DACA !important;
+font-size: 64px;
+text-align: center !important;}
+
+h2 {
+color: #62331f!important;
+font-size: 24px;}
+
+h3 {
+color: #E5DACA !important;
+font-size: 18px;}
+ 
+/* LINKS
+Color of links. This will affect all links on your page.
+Plan accordingly. */
+ 
+a:link,
+a:visited {
+color: #000000 !important;
+background: none !important; }
+   
+a:hover {
+color: #E5DACA !important; }
+ 
+/* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
+You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
+   
+.container.main {
+background: rgba(55, 58, 39, 0.2);
+border: 2px solid #000000;
+box-shadow: none;
+border-radius: 15px; }
+.col-md-9 {
+background: none; } 
+ 
+/* TOPBAR, NAVBAR, & BREADCRUMB 
+.topbar is the bar that shows your currency, your inbox, etc.
+.badge is the little icon that displays how many messages you have to read,
+and how many days a lioness has left until heat in caves
+.navbar is the bar that says "Den", "Crossroads", etc.
+.navbar li a:hover affects when you hover over a section of your navbar  */
+ 
+.topbar {
+background: rgb(167, 117, 77, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;  }
+
+.badge {
+background: rgb(150, 86, 54, 0.9) !important;
+color: #E5DACA !important; }
+ 
+.navbar {
+background: rgb(124, 54, 21, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important; }
+
+.navbar li a:hover {
+background: rgb(167, 117, 77, 0.9) !important;
+color: #E5DACA !important; }
+
+/* This is mobile collapable navbar color changes.
+toggle is the button that opens the navbar
+leave .navbar-toggle background set to #HEX to have it inherit the color of the navbar
+navbar-collapse is just there to hide the white line 
+*/
+
+.navbar-toggle {
+border: none !important;
+background: rgb(167, 117, 77, 0.8) !important; }
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important; }
+
+ 
+/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+
+.breadcrumb {
+background: rgb(167, 117, 77, 0.8) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;} 
+.breadcrumb .active {
+color: #E5DACA; }
+ 
+/* ALERTS 
+.alert is all alerts, only set this one if you want all alerts to be the same color
+.alert-success is the green one you see for hunting, patrolling, etc.
+.alert-danger is red alerts, like inbox
+.alert-warning is also some other red alerts, but I can't remember which ones. keep this
+and danger the same color for best results
+(quick notice maybe? more research)*/
+ 
+.alert {
+background: #HEX !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+text-align: center !important;  }
+.alert-warning {
+background: rgb(167, 117, 77, 0.9) !important;
+color: #E5DACA !important;}
+.alert-danger {
+background: rgb(150, 86, 54, 0.9) !important;
+color: #E5DACA !important;}
+.alert-success {
+background: rgb(54, 28, 6, 0.9) !important;
+color: #E5DACA !important;}
+ 
+
+/*COMMENT BOX 
+This is a complicated one. please read carefully
+div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
+.comment is the COMMENTS THEMSELVES
+If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
+.comment ONLY FILL IN div#commentBox
+
+.input.bad is the icon to delete comments. you will be the only one to see this
+.input.bad a is the color of the x inside of it
+*/
+
+div#commentBox {
+background: rgb(150, 86, 54, 0.9) !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+color: #62331f !important;}
+	
+.comment {     
+background: rgb(167, 117, 77, 0.9) !important;
+border: 2px solid #000000 !important;
+border-bottom: none !important;
+border-radius: 15px !important;
+color: #62331f !important;
+text-align: center !important;}
+.text-muted { 
+color: #62331f !important; }
+
+input.bad {
+background: rgb(54, 28, 6, 0.9) !important;
+color: #62331f !important;}
+input.bad a {
+color: #62331f !important; }
+
+table#player.table hr {
+display: none !important; }
+table#player.table div.xlarge { 
+margin-top: 10px !important; }
+
+ 
+/* SIDE PANELS 
+
+These are the panels that contain the actual information
+on the right side of your page, so where your exp, impression, etc. bars
+are contained, where your event currency is displayed, etc. */
+ 
+.panel {
+background: rgb(114, 59, 32, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+box-shadow: none !important;  }
+   
+/*IMPRESSION / ALL PROGRESS Bars
+Unless you color the progress bars below, all progress bars will default
+to the colors you put here.
+Bars will also inherit the border-radius value from this one, so it's
+not needed to specify border-radius for all bars. */
+.progress-bar {
+background: rgb(54, 28, 6, 0.9) !important; 
+border-radius: 15px !important; }
+
+/* ENERGY */ .progress-bar-warning { 
+background: rgb(124, 54, 21, 0.9) !important;
+color: #E5DACA !important;}
+/* HUNGER */ .progress-bar-danger { 
+background: rgb(167, 117, 77, 0.9) !important;
+color: #2a3a70 !important;}
+/* EXP + ACHIEVEMENTS */ .progress-bar-success { 
+background: rgb(150, 86, 54, 0.9) !important;
+color: #E5DACA !important;}
+
+/* This is the text that reads Energy: X% */
+.progress div {
+color: #E5DACA !important; }
+
+/* This is the background of the progress bars, aka the empty part. */
+.progress {
+background:  rgb(37, 24, 19, 0.5);
+color: #E5DACA !important;
+border-radius: 15px !important;  }
+ 
+/* CHAT 
+i had to change this due to issues.
+.s-chat-message controls backgrounds of chat, both even and odd, odd is the first
+.s-chat-message_mention controls when you get pinged.
+.s-chat-message__pinned is the pinned message
+s-chat-message_timestamp is the text that says how recently a message was posted
+*/
+ 
+.s-chat-message:nth-child(even) {
+    background: rgb(124, 54, 21, 0.9) !important;
+    border: 2px solid #000000 !important; }
+.s-chat-message:nth-child(odd) {
+background-color: rgb(167, 117, 77, 0.9) !important; }
+.s-chat-message__pinned {
+    background: rgb(54, 28, 6, 0.9)!important;
+    color: #E5DACA !important;
+    border: none !important; }
+.s-chat-message_timestamp {
+    color: #000000 !important; }
+
+	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+		background-color: rgb(150, 86, 54, 0.9) !important;
+		border-left: 2px solid #000000 !important;
+		color: #000000 !important;
+		border-top-right-radius: 15px !important;
+		border-bottom-right-radius: 15px !important;
+	}
+.s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
+color: #E5DACA !important; }
+   
+div#chatMessageContainer {
+    border: 2px solid #497fbd !important; }
+button#label_currentChannel {
+    background: rgb(150, 86, 54, 0.9) !important;
+    color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important; }
+
+div#lblCharacterCounter {
+color: #000000 !important; }
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+    background: rgb(150, 86, 54, 0.9) !important;
+    color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+box-shadow: none !important; }
+
+
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+		background: rgb(150, 86, 54, 0.9);}
+html.nolayout {
+background: none !important; }
+
+/* Emote List
+Keep border-top on div.emoteList.active::before as none, otherwise you'll
+have a super weird gap between the emotelist and the little triangle*/
+
+div.emoteList.active {
+  background: rgb(98, 51, 31, 0.8) !important;
+  border: 2px solid #000000 !important;
+  box-shadow: none !important;
+}
+div.emoteList.active::before {
+background: rgb(98, 51, 31, 0.8);
+border-top: none !important;
+border: 2px solid #000000 !important; }
+
+
+/* FAPA, KING DYNASTY, ETC.
+The .xsmall makes it where FAPA boxes are the same length.
+div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
+view breeding requests, view user log, and view attack history buttons */
+ 
+.feature {
+background: rgb(54, 28, 6, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;  }
+
+div.left {
+background: rgb(167, 117, 77, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important; }
+
+.xsmall {
+font-size: 16px !important; }
+ 
+/* LION INFO 
+Table - the background behind your table. You can make this a solid color by replacing
+rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
+ 
+.table {
+background: rgb(54, 28, 6, 0.9);
+border: none !important;
+border-collapse: separate;
+border-radius: 15px; }
+
+/* .top is where your king's name is displayed
+.bottom is where your number of mutations within your pride is displayed
+th is every other header on your den, like sparring table, reclaim left lions,
+edit details, etc. */
+
+.top, .bottom, th {
+background: rgb(124, 54, 21, 0.8)!important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important; }
+
+/* table.left will be used by the sections on the left of the edit your details panel once open
+.inner-table .left is used by the table that displays the names of the sections of
+info about your den, like your territory, your king's stats, etc. 
+.inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
+ 
+.table .left {
+background: rgb(150, 86, 54, 0.9) !important;
+border-radius: 15px !important; }
+
+.inner-table .left {
+background: rgb(150, 86, 54, 0.9) !important;
+border-radius: 15px!important;  }
+
+.inner-table .right {
+background: rgb(167, 117, 77, 0.9) !important;
+border-radius: 15px !important; 
+color: #000000 !important; } 
+
+.right_odd {
+background: none !important; }
+
+/* LION AND USER AVATAR OPACITY */
+   
+div#lion_image {
+opacity: 1.0;
+border-radius: 30%;
+overflow: hidden; }   
+table#player img {
+opacity: 1.0;
+border-radius: 30%; }
+
+/* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
+otherwise it can make your navbar look weird.
+192x120 */
+   
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://i.ibb.co/chVZkS81/Teal-Blake-tealcokeblake-Instagram-photos-and-videos.png');
+height: 170px !important;   /* matches official logo height */
+    top: -25%;                 /* adjust if you want it lower/higher */
+    position: relative;        /* ensures top offset works */
+}
+
+/* TEXT BOXES & BUTTONS -
+all text boxes and buttons will be whatever color you put in here
+you can separate them, just by copy and pasting names and the css code behind it
+for example, for input to be red while everything else is white, it would look like this
+input {background: red !important;}
+textarea, select, button.button, a.btn.btn-default.button {background: white !important;} */
+ 
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: rgb(150, 86, 54, 0.9) !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+color: #E5DACA !important;
+text-shadow: none !important; }
+ 
+/* CAVE NAMES - changes the color of of where cave names are displayed */
+ 
+.cave-grid,
+.mound-grid {
+background: rgb(150, 86, 54, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px!important; }
+
+/* CAVE & MOUND COVERS
+width: 240
+height: 120 (60 for half size - like the nesting banner)
+if you don't want these, delete this section of code.
+If you want big cave icons (like the ones here: https://images2.imgbox.com/26/21/3qjfGg8U_o.png), simply use a lioden
+bg or an image equal in size (640x500) 
+you can change the sizes on the nesting, unsorted, etc, to be the same as the other sizes, as well.
+beetle mounds are 130x80px 
+you can copy and paste for more caves or mounds than what's provided
+*/
+
+/* If you want each of your caves to have different pictures, use these, otherwise,
+delete, make sure to fill in the 'CAVEID' section */
+
+a[href$="524189"]>div.cave-grid>img {
+content: url('https://i.ibb.co/ynY0F28v/417075615511989974.webp')!important;
+width: 260px !important;
+height: 120px!important; }
+a[href$="512777"]>div.cave-grid>img {
+content: url('https://i.ibb.co/xKBG5Mdr/DUTCH-DUNES-The-dunes-are-inextricably-tied-to.webp')!important; 
+width: 260px !important;
+height: 120px!important; }
+a[href$="510494"]>div.cave-grid>img {
+content: url('https://i.ibb.co/q3D89m2Q/660269995367136041.webp')!important;
+width: 260px!important;
+height: 120px !important; }
+
+div.cave-grid>img[src$="cavedefault.jpg"] {
+content: url('https://i.ibb.co/JWT8y9C9/138696863514801671.webp')!important;
+width: 260px;
+height: 120px; }
+
+div.cave-grid>img[src$="caveunused.jpg"] {
+content: url('https://i.ibb.co/JWT8y9C9/138696863514801671.webp')!important;
+width: 260px;
+height: 120px; }
+
+/* This changes the image of each respective icon
+delete the width and height sections if you're using images that are 120 x 60*/
+div.cave-grid>img[src$="unsortedlionsbanner.png"] {
+content: url('https://i.ibb.co/WvV6TjcD/97671885652751345.webp')!important;
+width: 260px;
+height: 120px; }
+div.cave-grid>img[src$="nestingbanner.png"] {
+	content: url('https://i.ibb.co/tp2Z4fM1/cave.webp')!important;
+width: 260px;
+height: 120px; }
+div.cave-grid>img[src$="prideoverviewbanner.png"] {
+content: url('https://i.ibb.co/HLLnm1K0/535295105690218707.jpg')!important;
+width: 260px;
+height: 120px; }
+
+/* This changes unsorted beetle icon */
+
+div.mound-grid>img[src$="beetleunsorted.png"] {
+content:url('https://i.ibb.co/RTkb4Yr2/insect.webp') !important;
+background-size: cover;
+width: 100%;
+height: auto; } 
+/* this changes ALL beetle mounds to be the same image */
+div.mound-grid>img[src$="beetlemound.png"] {
+content:url('https://i.ibb.co/RTkb4Yr2/insect.webp') !important;
+background-size: cover;
+width: 100%;
+height: auto; } 
+
+/* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+Codes may be edited, used in commissions or for personal use
+Please do not remove credit
+*/
+
+/* KING DYNASTY */
+img[src$="den_ancestors.png"] {
+    content:url('https://i.ibb.co/Q7vfp1VN/2012.webp')!important;
+    width:185px!important; }
+ 
+/* PRIDE DYNASTY */
+img[src$="ancestorsfem.png"] {
+    content:url('https://i.ibb.co/Q7vfp1VN/2012.webp')!important;
+    width:185px!important; }
+ 
+/* ACHIEVMENTS */
+img[src$="den_achievements.png"] {
+    content:url('https://i.ibb.co/Q7vfp1VN/2012.webp')!important;
+    width:185px!important; }
+ 
+/* SHOWCASE */
+img[src$="den_showcase.png"] {
+    content:url('https://i.ibb.co/Q7vfp1VN/2012.webp')!important;
+    width:185px!important; }
+
+
+/* BEETLE BOOK */
+img[src$="den_beetlebook.png"] {
+    content:url('https://i.ibb.co/Q7vfp1VN/2012.webp')!important;
+    width:185px!important; }
+
+/* CAVE COMPATIBILITY
+featured-lion changes the colors behind your featured lion, literally the strip of text where 
+it says 'featured lion: NAME'
+the image src cave default changes the image behind your lion. it will not make them display decor.
+
+table#pride.table controls where your lions names are shown. we're only giving a color value
+here, but you can also edit the background by adding in a background value.
+the a, and a:visited values are for links. this will make your lions names be the same color as whatever
+color you set for the text
+table#pride.table .xsmall just puts the lion subtext back to its regular size, since we edited all
+.xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
+
+.featured-lion {
+background: rgb(150, 86, 54, 0.9) !important;
+color: #62331f !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+padding: 0;
+margin: 0 auto;
+max-width: 640px;
+font-weight: bold;
+font-size: 14px; }
+
+img[src*="cave/default"] {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/hyenarocks.png') !important;}
+
+table#pride.table, table#pride.table a, table#pride.table a:visited {
+color: #E5DACA !important; }
+
+table#pride.table .xsmall
+{font-size: 12px !important;}
+	
+/ * NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
+and removes link underlines from edit your details */
+		
+.footer a:link, .footer a:visited, .footer a:active {
+border-bottom: none !important; }
+
+td.bottom a, th a {
+border-bottom: none !important; }
+
+/* BOXES
+do not give the box container a background.
+Box1, Box2, & Box3 can be repeated as many times as possible, just make sure you properly close them.
+box html should look like this
+<div class="boxcontainer"><div class="Box1">text</div></div>
+<div class="boxcontainer"><div class="Box3">text</div><div class="Box2">text</div></div> */
+
+.boxcontainer {
+background: none;
+height: 75px;
+padding: 0px;
+display: block;
+justify-content: center;
+transition: 1s }
+.boxcontainer:hover {
+height: 250px; }
+   
+.Box1 {
+float: left;
+background: rgb(54, 28, 6, 0.9) !important;
+color: #E5DACA !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+padding: 5px;
+float: left;
+height: 75px;
+width: 100%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box1:hover {
+overflow-y: auto;
+height: 250px; }
+   
+.Box2 {
+float: left;
+background: rgb(167, 117, 77, 0.9) !important;
+color: #000000 !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+padding: 5px;
+float: left;
+height: 75px;
+width: 50%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box2:hover {
+overflow-y: auto;
+height: 250px; }
+	
+.Box3 {
+float: right;
+background: rgb(167, 117, 77, 0.9) !important;
+color: #000000 !important;
+border: 2px solid #000000 !important;
+border-radius: 15px !important;
+padding: 5px;
+float: right;
+height: 75px;
+width: 50%;
+overflow: hidden;
+margin-bottom: 10px;
+transition: 1s }   
+.Box3:hover {
+overflow-y: auto;
+height: 250px; }
+
+
+/* ALL CURRENCY ICONS - also by kat and pandora 
+if you do not want to change currency icons, simply delete this section of code */
+ 
+/* GOLD BEETLE */
+img[src$="gold.png"] {
+    content:url('https://i.ibb.co/B21nLVX9/download-22.png')!important;
+    width:30px!important; }
+ 
+/* SILVER BEETLE */
+img[src$="silver.png"] {
+    content:url('https://i.ibb.co/cSrGvnW1/download-21.png')!important;
+    width:30px!important; }
+
+
+/* IF YOU WANT A CUSTOM CURSOR GO TO https://www.cursors-4u.com/
+AND COPY AND PASTE THE PROVIDED CODE ONCE YOU CLICK THE GET HTML/CSS CODE BUTTON
+DO IT BELOW THIS POINT BUT BEFORE THE CREDIT */
+	
+/* CREDIT - no touchy this part, the code will work just fine */
+ 
+.breadcrumb::after {
+content: "CSS by Laya16052 (#564564/#577399)";
+color: #000000;
+position: absolute;
+right: 15%;
+z-index: 100; }
+
+/* These are nice little QOL codes, credit to their creators!
+	
+Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
+Codes may be edited, used in commissions or for personal use
+Please do not remove credit
+
+
+note from jes:
+For the members online and offline code, please only fill out one or the other.
+If you want a solid color, only fill in the 'background'
+if you want an image, only fill in the 'content' 
+or fill out both i can't stop you but it'll be a clusterfuck */
+
+
+/* MEMBER ONLINE */
+.member-online {
+    background: none;
+    content:url('https://i.ibb.co/fwtbYpM/perro-feliz-poteado.png')!important;
+	border-radius: 0px;
+    width:90px!important;
+    height:90px;
+	margin:-10px;
+	margin-left:10px; }
+	
+/* MEMBER OFFLINE */
+.member-offline {
+    background: none;
+    content:url('https://i.ibb.co/Tx11r3z0/I-can-design-Modern-Professional-Simple-Clean-and.png')!important;
+	border-radius: 0px;
+    width:90px!important;
+    height:90px;
+	margin:-10px;
+	margin-left:10px;
+	filter: saturate(0%); }	
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%;
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%;
+        }
+    }
+
+( for Removing the border ) 
+
+
+/* tables */
+        .table {
+            background: none;
+            color: #62331f !important;
+            border: none !important;
+            border-collapse: separate;
+            border-radius: 15px;
+            box-shadow: none !important;
+        }
+
+
+
+
+/* CUSTOM LAYOUTS (CODE MADE BY #139 ON LIODEN) */
+    .pun-credit {
+        position: fixed;
+        bottom: 0px;
+        right: 0px;
+        color: #62331f !important;
+        font-size: 10px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-align: center;
+        background: rgb(150, 86, 54, 0.9);
+        padding: 5px;
+    }
+    .pun-credit a {
+        color: #000000 !important;
+    }
+    .pun-credit a:hover {
+        opacity: 1 !important;
+    }
+    .pun-credit:hover {
+        opacity: 1;
+        transition: 2s;
+    }
+    .pun-table {
+        width: 640px;
+        background: url('https://i.ibb.co/k2SptBcp/985162487222145226.webp');
+    }
+    .pun-spacer {
+        background: none;
+        width: 320px;
+    }
+    .pun-content {
+        background: rgb(167, 117, 77, 0.9) !important;
+        color: #62331f;
+        text-align: center;
+        height: 400px;
+        overflow: auto;
+        width: 350px;
+        padding: 20px;
+        border-radius: 15px;
+        font-size: 12px;
+    }
+    .pun-content a {
+        color: #000000 !important;
+        font-weight: normal !important;
+        opacity: 0.5;
+    }
+    .pun-content a:hover {
+        opacity: 1 !important;
+    }
+    .pun-links {
+        background: rgb(150, 86, 54, 0.9) !important;
+        color: #000000;
+        text-transform: uppercase;
+        font-size: 11px;
+        font-weight: normal;
+        letter-spacing: 1px;
+        text-align: center;
+        border-radius: 15px;
+    }
+    .pun-links a {
+        color: #000000 !important;
+    }
+    .pun-graphics {
+        background: rgb(150, 86, 54, 0.9) !important;
+        color: #000000;
+        text-align: center;
+        border-radius: 15px;
+    }
+    .pun-graphics a {
+        color: #000000 !important;
+    }
+
+/* PAGEDOLL */
+.container.main::before {
+background-image: url('');
+background-size: contain;
+background-repeat: no-repeat;
+position: fixed;
+display: block;
+height:250px;
+width:250px;
+right:-0px;
+bottom: -10px;
+z-index: 100;
+pointer-events: none
+
+
