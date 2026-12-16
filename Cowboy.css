@@ -457,15 +457,15 @@ you can copy and paste for more caves or mounds than what's provided
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-a[href$="524189"]>div.cave-grid>img {
+a[href$="557222"]>div.cave-grid>img {
 content: url('https://i.ibb.co/ynY0F28v/417075615511989974.webp')!important;
 width: 260px !important;
 height: 120px!important; }
-a[href$="512777"]>div.cave-grid>img {
+a[href$="558148"]>div.cave-grid>img {
 content: url('https://i.ibb.co/xKBG5Mdr/DUTCH-DUNES-The-dunes-are-inextricably-tied-to.webp')!important; 
 width: 260px !important;
 height: 120px!important; }
-a[href$="510494"]>div.cave-grid>img {
+a[href$="449136"]>div.cave-grid>img {
 content: url('https://i.ibb.co/q3D89m2Q/660269995367136041.webp')!important;
 width: 260px!important;
 height: 120px !important; }
