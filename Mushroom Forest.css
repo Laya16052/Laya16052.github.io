@@ -12,7 +12,7 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 /* BACKGRoUND */
 
 body {
-	background: url('https://i.postimg.cc/W1xYsS1T/Untitled-Artwork.webp') center center fixed;
+	background: url('https://i.ibb.co/39fGnXbr/Untitled-Artwork.webp') center center fixed;
 	background-size: 100%;
 	font-family: "Sancreek", serif;
 	color: #ffffff;
@@ -713,7 +713,7 @@ max-width:185px !important;
 /*mobile background fixer code by tawnycollar #251887. do not remove credit.*/
 @media screen and (max-width: 768px){
 body {
-background: url("https://i.postimg.cc/W1xYsS1T/Untitled-Artwork.webp") no-repeat center center fixed;
+background: url("https://i.ibb.co/39fGnXbr/Untitled-Artwork.webp") no-repeat center center fixed;
 -webkit-background-size: cover;
 -moz-background-size: cover;
 -o-background-size: cover;
@@ -729,7 +729,7 @@ height:160vh;
 left:0;
 right:0;
 z-index:-1; 
-background: url("https://i.postimg.cc/W1xYsS1T/Untitled-Artwork.webp") center center;
+background: url("https://i.ibb.co/39fGnXbr/Untitled-Artwork.webp") center center;
 -webkit-background-size: cover;
 -moz-background-size: cover;
 -o-background-size: cover;
@@ -741,7 +741,7 @@ color: #ffffff;
 /* desktop background */
 @media screen and (min-width: 768px){
 body {
-background: url("https://i.postimg.cc/W1xYsS1T/Untitled-Artwork.webp") center center fixed;
+background: url("https://i.ibb.co/39fGnXbr/Untitled-Artwork.webp") center center fixed;
 background-repeat: no-repeat;
 background-size: cover;
 -webkit-background-size: cover; 
