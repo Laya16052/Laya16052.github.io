@@ -502,8 +502,8 @@ table#player img {
 /* LIODEN LOGO REPLACER */
 
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
-	content: url('https://file.garden/YY8gvftBp0P7hci5/015A2055-7BC1-486A-8749-92201E312C9A.png');
-height: 120px !important;   /* matches official logo height */
+	content: url('https://static.lioden.com/img/layout/logo-full-2.png');
+height: auto !important;   /* matches official logo height */
     top: -25%;                 /* adjust if you want it lower/higher */
     position: relative;        /* ensures top offset works */
 }
