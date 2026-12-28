@@ -458,15 +458,15 @@ you can copy and paste for more caves or mounds than what's provided
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-a[href$="524189"]>div.cave-grid>img {
+a[href$="506098"]>div.cave-grid>img {
 content: url('https://i.ibb.co/PZsz6LpW/5d4e45c93d1127e10891b0ca056572f9.jpg')!important;
 width: 260px !important;
 height: auto!important; }
-a[href$="517361"]>div.cave-grid>img {
+a[href$="511420"]>div.cave-grid>img {
 content: url('https://i.ibb.co/JwbCT6PS/413d410f96a8eec504d47e17630b6167.jpg')!important; 
 width: 260px !important;
 height: auto!important; }
-a[href$="506762"]>div.cave-grid>img {
+a[href$="511473"]>div.cave-grid>img {
 content: url('https://i.ibb.co/1YG89JYC/10399559786b9831124b870f66178d36.jpg')!important;
 width: 260px !important;
 height: auto!important; }
