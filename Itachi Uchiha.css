@@ -421,6 +421,33 @@ color: #ffffff !important; }
 .right_odd {
 background: none !important; }
 
+/* CUSTOM KING TITLES
+Codes made by Pandora #144118  
+Codes may be edited, used in commissions or for personal use
+Please do not remove credit
+
+
+note: you can use both, one, or the other.
+if you don't want to use them, just delete this section.
+just don't use apostraphes (') in the actual text, that messes with the code
+*/
+ 
+/* CUSTOM KING TITLE - AFTER */
+ 
+#about > tbody > tr:nth-child(1) > td > div::after {
+    content:'';
+    font-size:17px;
+    
+}
+ 
+/* CUSTOM KING TITLE - BEFORE */
+ 
+#about > tbody > tr:nth-child(1) > td > div::before {
+    content:'Starlit Queen,';
+    font-size:17px;
+    
+}
+
 /* DEN ICON IMAGE REPLACEMENTS - These replace the custom images shown next to message, view trades, etc.
 if you don't want these changed, just do not edit this part. 
 the names are pretty self explanatory
