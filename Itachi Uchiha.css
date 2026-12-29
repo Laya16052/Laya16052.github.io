@@ -55,13 +55,13 @@ BUT I recommend repeating patterns rather than full images. */
 body {
 background: url('https://i.ibb.co/4ZjRkpHg/itachi-uchiha-iconic-presence-np-1920x1080.jpg') center center fixed;
 background-size: 100%;
-color: #5e020a; } }
+color: #ffffff; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://i.ibb.co/4ZjRkpHg/itachi-uchiha-iconic-presence-np-1920x1080.jpg') center center fixed;
 background-size: cover;
-color: #5e020a; } }
+color: #ffffff; } }
 
 /* SCROLL BOXES */
  
